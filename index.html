@@ -1,0 +1,188 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>New Project</title>
+    <link rel="icon" href="https://i.postimg.cc/jSLBLYzB/icon.png">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Doto:wght@100..900&family=Permanent+Marker&family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div class='parent'>
+      <img class='rock', src=https://i.postimg.cc/hGTVvTGC/rock-paper-scissors-icon-set-on-white-background-vector.jpg, onclick="
+          user = 1;
+          playermov = 'rock';
+          computer = Math.random();
+          
+          if (computer >= 0 && computer < 1/3){
+            computer = 1;
+            compmov = 'rock';
+          };
+          
+          if (computer >= 1/3 && computer < 2/3){
+            computer = 2;
+            compmov = 'paper';
+          };
+          
+          if (computer >= 2/3 && computer < 1){
+            computer = 3;
+            compmov = 'scissors';
+          };
+          
+          if (user === 1 && computer == 1){
+            result = 'tie.';
+          }
+          
+          if (user === 1 && computer == 2){
+            result = 'lose.';
+            winRate = 0;
+          }
+          
+          if (user === 1 && computer == 3){
+            result = 'win.';
+            winRate = winRate + 1;
+          }
+          
+          compOut = document.getElementById('compOut');
+          compOut.innerHTML = 'I chose ' + compmov;
+          
+          playerOut = document.getElementById('playerOut');
+          playerOut.innerHTML = 'You chose ' + playermov;
+          
+          winStat = document.getElementById('winStat');
+          winStat.innerHTML = 'You ' + result;
+          
+          winOut = document.getElementById('winOut');
+          winOut.innerHTML = winRate;
+          
+          result = '';
+        ">
+      <img class='paper', src=https://i.postimg.cc/hGTVvTGC/rock-paper-scissors-icon-set-on-white-background-vector.jpg, onclick="
+          user = 2;
+          playermov = 'paper';
+          computer = Math.random();
+          
+          if (computer >= 0 && computer < 1/3){
+            computer = 1;
+            compmov = 'rock';
+          };
+          
+          if (computer >= 1/3 && computer < 2/3){
+            computer = 2;
+            compmov = 'paper';
+          };
+          
+          if (computer >= 2/3 && computer < 1){
+            computer = 3;
+            compmov = 'scissors';
+          };
+          
+          if (user === 2 && computer == 1){
+            result = 'win.';
+            winRate = winRate + 1;
+          }
+          
+          if (user === 2 && computer == 2){
+            result = 'tie.';
+          }
+          
+          if (user === 2 && computer == 3){
+            result = 'lose.';
+            winRate = 0;
+          }
+          
+          compOut = document.getElementById('compOut');
+          compOut.innerHTML = 'I chose ' + compmov;
+          
+          playerOut = document.getElementById('playerOut');
+          playerOut.innerHTML = 'You chose ' + playermov;
+          
+          winStat = document.getElementById('winStat');
+          winStat.innerHTML = 'You ' + result;
+          
+          winOut = document.getElementById('winOut');
+          winOut.innerHTML = winRate;
+          
+          result = '';
+        ">
+      <img class='scissors', src=https://i.postimg.cc/hGTVvTGC/rock-paper-scissors-icon-set-on-white-background-vector.jpg, onclick="
+          user = 3;
+          playermov = 'scissors';
+          computer = Math.random();
+          
+          if (computer >= 0 && computer < 1/3){
+            computer = 1;
+            compmov = 'rock';
+          };
+          
+          if (computer >= 1/3 && computer < 2/3){
+            computer = 2;
+            compmov = 'paper';
+          };
+          
+          if (computer >= 2/3 && computer < 1){
+            computer = 3;
+            compmov = 'scissors';
+          };
+          
+          if (user === 3 && computer == 1){
+            result = 'lose.';
+            winRate = 0;
+          }
+          
+          if (user === 3 && computer == 2){
+            result = 'win.';
+            winRate = winRate + 1;
+          }
+          
+          if (user === 3 && computer == 3){
+            result = 'tie.';
+          }
+          
+          compOut = document.getElementById('compOut');
+          compOut.innerHTML = 'I chose ' + compmov;
+          
+          playerOut = document.getElementById('playerOut');
+          playerOut.innerHTML = 'You chose ' + playermov;
+          
+          winStat = document.getElementById('winStat');
+          winStat.innerHTML = 'You ' + result;
+          
+          winOut = document.getElementById('winOut');
+          winOut.innerHTML = winRate;
+          
+          result = '';
+          
+        ">
+        
+      </div>
+        <div class='outputParent'>
+          <div class='outStack1'>
+            <div class='output1' id='playerOut'>Your move</div>
+            <div class='l1'>YOU</div>
+          </div>
+          <div class='outStack2'>
+            <div class='output2' id='compOut'>My move</div>
+            <div class='l2'>COMPUTER</div>
+          </div>
+          <div class='outStack3'>
+            <div class='output3' id='winOut'>0</div>
+            <div class='l4'>SCORE</div>
+          </div>
+        </div>
+      <div class='outStack4'>
+            <div class='output4' id='winStat'>Win/Lose</div>
+            <div class='l3'>STATUS</div>
+          </div>
+    <script>
+      let user = 0;
+      let turn = false;
+      let computer = null;
+      let result = '';
+      let compmov ='';
+      let winRate = 0;
+    </script>
+  </body>
+</html>

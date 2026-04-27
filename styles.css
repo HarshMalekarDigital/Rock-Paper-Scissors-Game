@@ -1,0 +1,95 @@
+.parent{
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  justify-content: center;
+}
+
+.outputParent{
+  display: flex;
+  border-style: none;
+  text-align: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.outStack1, .outStack2, .outStack3, .outStack4{
+  justify-items: center;
+  font-size: 15px;
+  font-family: arial;
+  font-weight: bold;
+  opacity: 0.5;
+}
+
+  .output1, .output2, .output3, .output4{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 75px;
+  height: 75px;
+  font-family: arial;
+  font-size: 10px;
+  color: white;
+  border-radius: 50%;
+}
+
+.output1{
+  background-color: rgb(137,169,216);
+}
+
+.output2{
+  background-color: rgb(137,169,216);
+}
+
+.output3{
+  background-color: green;
+  font-size: 50px;
+}
+
+.output4{
+  background-color: red;
+}
+
+.rock{
+ display: block;
+ width: 75px;
+ height: 100px;
+ object-fit: cover;
+ object-position: left;
+ opacity: 0.5;
+ transition: opacity 0.15s;
+}
+
+.paper{
+ display: block;
+ width: 75px;
+ height: 100px;
+ object-fit: cover;
+ object-position: center;
+ opacity: 0.5;
+ transition: opacity 0.15s;
+}
+
+.scissors{
+ display: block;
+ width: 75px;
+ height: 100px;
+ object-fit: cover;
+ object-position: right;
+ opacity: 0.5;
+ transition: opacity 0.15s;
+}
+
+.rock, .paper, .scissors{
+  border: none;
+  outline: none;
+}
+
+.rock:hover, .paper:hover, .scissors:hover, .bd1:hover{
+  opacity: 1;
+  cursor: pointer;
+}
+
+.rock:active, .paper:active, .scissors:active, .bd1:active{
+  opacity: 0.8;
+}
